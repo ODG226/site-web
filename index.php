@@ -242,7 +242,7 @@
                   <div class="item-preview wow fadeInDown" data-wow-delay=".2s"><img src="images/user-4-216x216.jpg" alt="" width="216" height="108"/>
                   </div>
                   <div class="item-description wow fadeInUp" data-wow-delay=".3s">
-                    <p>Deux ans après l'implication de СonsultBiz, nous sommes remarquablement réussis et leaders des marchés servis. Cela a apporté une connaissance industrielle, les meilleures pratiques et des solutions concrètes aux défis complexes que nous avons rencontrés.</p>
+                    <p>Deux ans après l'implication de Koudami Multi Servcies, nous sommes remarquablement réussis et leaders des marchés servis. Cela a apporté une connaissance industrielle, les meilleures pratiques et des solutions concrètes aux défis complexes que nous avons rencontrés.</p>
                     <div class="item-subsection"><span class="item-subsection-title devider-left">Yasmina OUEDRAOGO</span><span>Client Regulier</span></div>
                   </div>
                 </div>
