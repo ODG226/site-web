@@ -12,11 +12,11 @@
                 <div class="rd-navbar-main-element">
                   <div class="rd-navbar-nav-wrap">
                     <ul class="rd-navbar-nav">
-                      <li class="rd-nav-item "><a class="rd-nav-link" href="index.php">Accueil</a>
+                      <li class="rd-nav-item"><a class="rd-nav-link" href="index.php">Accueil</a>
                       </li>
-                      <li class="rd-nav-item active"><a class="rd-nav-link" href="about.php">A propos</a>
+                      <li class="rd-nav-item "><a class="rd-nav-link" href="about.php">A propos</a>
                       </li>
-                      <li class="rd-nav-item"><a class="rd-nav-link" href="project.php">Nos réalisations</a>
+                      <li class="rd-nav-item active"><a class="rd-nav-link" href="project.php">Nos réalisations</a>
                       </li>
                       <li class="rd-nav-item"><a class="rd-nav-link" href="contacts.php">Contacts</a>
                       </li>

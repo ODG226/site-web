@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/bootstrap.css">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project.css">
     <style>.ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}</style>
   </head>
 <body>
@@ -18,7 +19,7 @@
         <!--RD Navbar-->
         <?php include 'layout/navbar1.php'; ?>
 
-        <?php include 'layout/navbar2.php'; ?>
+        <?php include 'layout/navbar2 project.php'; ?>
       </header>
 
     <section class="section section-intro context-dark">
@@ -34,7 +35,7 @@
     </section>
 
     <section class="section section-md">
-    
+      <?php include 'layout/travaux.php'; ?>
     </section>
 
     <?php include 'layout/footer.php'; ?>
