@@ -149,26 +149,7 @@
           </div>
         </div>
       </section>
-      <!--Brands-->
-      <section class="section section-md bg-gray-lighten">
-        <div class="container">
-          <div class="row">
-            <!-- Owl Carousel-->
-            <div class="owl-carousel text-center owl-brand" data-items="1" data-sm-items="2" data-md-items="3" data-lg-items="3" data-xl-items="5" data-xxl-items="5" data-dots="true" data-nav="false" data-stage-padding="15" data-loop="false" data-margin="30" data-mouse-drag="false" data-autoplay="true">
-              <div class="item"><img src="image/brand-1.png" alt="" width="200" height="24"/>
-              </div>
-              <div class="item"><img src="image/brand-2.png" alt="" width="200" height="24"/>
-              </div>
-              <div class="item"><img src="image/brand-3.png" alt="" width="200" height="24"/>
-              </div>
-              <div class="item"><img src="image/brand-4.png" alt="" width="200" height="24"/></div>
-              <div class="item"><img src="image/brand-5.png" alt="" width="200" height="24"/>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!--Cta section-->
+      <!-- Call to action-->
       <section class="section section-md" style="background:url(image/bg-image-4.png) no-repeat; background-size: cover;">
         <div class="container">
           <div class="row justify-content-center">
